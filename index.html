@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Bella Cucina - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-utensils"></i> La Bella Cucina
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to La Bella Cucina</h1>
+            <p>Experience Authentic Italian Cuisine</p>
+            <a href="#reservation" class="btn">Book a Table</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizer">Appetizers</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+                <button class="filter-btn" data-filter="beverage">Beverages</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-item" data-category="appetizer">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\Bruschetta.1.jpg" alt="Bruschetta">
+                    <div class="menu-item-content">
+                        <h3>Bruschetta</h3>
+                        <p>Toasted bread with fresh tomatoes, basil, and garlic</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-item" data-category="main">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\Carbonara.2.jpg" alt="Pasta Carbonara">
+                    <div class="menu-item-content">
+                        <h3>Pasta Carbonara</h3>
+                        <p>Creamy pasta with bacon, eggs, and parmesan</p>
+                        <span class="price">$15.99</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-item" data-category="main">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\Margherita Pizza.3.jpg" alt="Margherita Pizza">
+                    <div class="menu-item-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Classic pizza with tomato, mozzarella, and basil</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="menu-item" data-category="dessert">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\Tiramisu.4.jpg" alt="Tiramisu">
+                    <div class="menu-item-content">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian coffee-flavored dessert</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="menu-item" data-category="beverage">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\House Wine.5.jpg" alt="Italian Wine">
+                    <div class="menu-item-content">
+                        <h3>House Wine</h3>
+                        <p>Red or white wine from local vineyards</p>
+                        <span class="price">$6.99</span>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="menu-item" data-category="appetizer">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\Fried Calamari.6.jpg" alt="Calamari">
+                    <div class="menu-item-content">
+                        <h3>Fried Calamari</h3>
+                        <p>Crispy squid rings with marinara sauce</p>
+                        <span class="price">$10.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download.jpg" alt="Restaurant Interior">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download (1).jpg" alt="Chef Cooking">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download (2).jpg" alt="Food Plating">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download (3).jpg" alt="Dining Area">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download (4).jpg" alt="Bar Area">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\download (5).jpg" alt="Outdoor Seating">
+                    <div class="overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\customer.1.jpg" alt="Customer" class="testimonial-img">
+                    <p>"The best Italian food I've ever had! The pasta carbonara is absolutely divine."</p>
+                    <h4>- Sarah Johnson</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\customer.2.jpg" alt="Customer" class="testimonial-img">
+                    <p>"Amazing ambiance and exceptional service. Perfect place for a romantic dinner!"</p>
+                    <h4>- Michael Chen</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <img src="D:\Full Stack Developer\Restaurant-website\assets\customer.3.jpg" alt="Customer" class="testimonial-img">
+                    <p>"The tiramisu is to die for! I come here every weekend with my family."</p>
+                    <h4>- Emily Rodriguez</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Book a Table</h2>
+            <form id="reservation-form" class="reservation-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <input type="time" id="time" required>
+                </div>
+                <div class="form-group">
+                    <select id="guests" required>
+                        <option value="">Number of Guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5+">5+ People</option>
+                    </select>
+                </div>
+                <div class="form-group full-width">
+                    <textarea id="message" rows="3" placeholder="Special Requests (Optional)"></textarea>
+                </div>
+                <button type="submit" class="btn btn-submit">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Address</h3>
+                    <p>123 Italian Street, Food City, FC 12345</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>info@labellacucina.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Hours</h3>
+                    <p>Mon-Sun: 11:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 La Bella Cucina. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-tripadvisor"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
